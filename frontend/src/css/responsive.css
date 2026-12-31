@@ -1,0 +1,326 @@
+@media(max-width:900px) {
+
+    .nav-links {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .opening {
+        grid-template-columns: .9fr 1.1fr;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px,6.2vw,76px);
+    }
+
+    .hero-foot {
+        margin-top: 24px;
+    }
+
+    .scene-meta {
+        display: none;
+    }
+
+    .lab-grid {
+        gap: 4%;
+    }
+
+    .lab-chapters article {
+        grid-template-columns: 43px 1fr;
+        gap: 12px;
+    }
+
+    .chapter-number {
+        font-size: 34px;
+    }
+
+    .lab-chapters article {
+        min-height: 390px;
+    }
+}
+
+@media(max-width:650px) {
+
+    .navbar {
+        padding-block: 12px;
+        gap: 10px;
+    }
+
+    .navbar .button {
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    .brand {
+        font-size: 26px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .opening {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        padding: 0 var(--page-gutter);
+    }
+
+    .hero {
+        padding: 23px 0 5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(37px,10vw,61px);
+        margin: 12px 0;
+    }
+
+    .hero h1 br {
+        display: none;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .hero-actions {
+        margin-top: 15px;
+        gap: 12px;
+    }
+
+    .hero-actions .button {
+        font-size: 12px;
+        padding: 11px 13px;
+    }
+
+    .text-link {
+        font-size: 12px;
+    }
+
+    .hero-foot {
+        display: none;
+    }
+
+    .hero-kicker {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .scene {
+        height: clamp(235px,calc(100svh - 320px),420px);
+        flex: none;
+    }
+
+    .scene-label {
+        font-size: 11px;
+        max-width: 80px;
+        top: 4%;
+    }
+
+    .scene-label b {
+        font-size: 27px;
+    }
+
+    .scene-word {
+        font-size: clamp(42px,16vw,92px);
+    }
+
+    .scene-hint {
+        font-size: 10px !important;
+        max-width: 55% !important;
+    }
+
+    .scene-controls .button {
+        width: 37px;
+        height: 37px;
+    }
+
+    .timeline button {
+        font-size: 11px;
+        padding: 12px 0;
+    }
+
+    .story-content {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .deliverable {
+        padding: 18px;
+    }
+
+    .story-content h2 {
+        font-size: 30px;
+    }
+
+    .story-content p,.deliverable p {
+        font-size: 14px;
+    }
+
+    .lab {
+        padding-block: 55px;
+    }
+
+    .lab-intro {
+        margin-bottom: 28px;
+        text-align: left;
+    }
+
+    .lab-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .lab-sticky {
+        position: relative;
+        top: auto;
+        width: 100%;
+    }
+
+    .lab-display {
+        min-height: 295px;
+    }
+
+    .lab-chapters article {
+        min-height: 0;
+        grid-template-columns: 40px 1fr;
+        padding: 24px 0;
+        gap: 12px;
+    }
+
+    .lab-chapters article::before {
+        left: -7px;
+    }
+
+    .lab-chapters h3 {
+        font-size: 27px;
+    }
+
+    .next-step,.faq-section {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding-block: 50px;
+    }
+
+    .next-art {
+        max-height: 230px;
+    }
+
+    .closing {
+        flex-wrap: wrap;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .footer-brand {
+        grid-column: 1/-1;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-height:650px) and (min-width:651px) {
+
+    .opening {
+        min-height: 400px;
+        height: calc(100svh - 108px);
+    }
+
+    .hero {
+        padding-block: 16px;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px,5.5vw,72px);
+        margin: 12px 0;
+    }
+
+    .hero-actions {
+        margin-top: 18px;
+    }
+
+    .hero-foot {
+        margin-top: 20px;
+    }
+
+    .lab-sticky {
+        top: 10px;
+    }
+
+    .lab-window {
+        padding: 15px;
+    }
+
+    .lab-display {
+        min-height: 265px;
+    }
+}
+
+@media(max-width:360px) {
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-actions {
+        gap: 9px;
+    }
+
+    .timeline button {
+        font-size: 10px;
+    }
+
+    .lab-tabs button {
+        font-size: 10px;
+    }
+}
+
+@media(max-width:650px) {
+
+    .opening {
+        gap: 0;
+        height: auto;
+    }
+
+    .hero {
+        padding: 18px 0 12px;
+    }
+
+    .hero h1 {
+        font-size: clamp(32px,8.5vw,49px);
+        margin: 10px 0;
+    }
+
+    .scene {
+        height: clamp(260px,calc(100svh - 340px),430px);
+        min-height: 260px;
+    }
+
+    .scene-label {
+        top: 8px;
+        max-width: 145px;
+    }
+
+    .scene-label b {
+        font-size: 24px;
+    }
+
+    .scene-word {
+        font-size: clamp(42px,14vw,90px);
+    }
+}
+
+@media(max-height:650px) and (min-width:651px) {
+
+    .opening {
+        min-height: 350px;
+        height: calc(100svh - 132px);
+    }
+}

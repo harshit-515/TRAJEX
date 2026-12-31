@@ -1,0 +1,89 @@
+{
+  "properties": [
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "description": "Secret used for JWT signing and verification."
+    },
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "description": "JWT access token expiration duration."
+    },
+    {
+      "name": "jwt.issuer",
+      "type": "java.lang.String",
+      "description": "Issuer of TRAJEX authentication tokens."
+    },
+    {
+      "name": "app.password-reset.expiration",
+      "type": "java.lang.Long",
+      "description": "Password reset token expiration duration."
+    },
+    {
+      "name": "app.ai.gemini.api-key",
+      "type": "java.lang.String",
+      "description": "Google Gemini API key."
+    },
+    {
+      "name": "app.ai.gemini.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for the Gemini API."
+    },
+    {
+      "name": "app.ai.gemini.model",
+      "type": "java.lang.String",
+      "description": "Gemini model used by the AI Career Coach."
+    },
+    {
+      "name": "app.ai.gemini.api-version",
+      "type": "java.lang.String",
+      "description": "Gemini API version."
+    },
+    {
+      "name": "app.ai.gemini.max-output-tokens",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of AI response tokens."
+    },
+    {
+      "name": "app.ai.gemini.connect-timeout",
+      "type": "java.lang.Integer",
+      "description": "Gemini connection timeout in milliseconds."
+    },
+    {
+      "name": "app.ai.gemini.read-timeout",
+      "type": "java.lang.Integer",
+      "description": "Gemini response timeout in milliseconds."
+    },
+    {
+      "name": "app.ai.coach.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Enable or disable the AI Career Coach."
+    },
+    {
+      "name": "app.ai.coach.max-message-length",
+      "type": "java.lang.Integer",
+      "description": "Maximum permitted user message length."
+    },
+    {
+      "name": "app.ai.coach.max-recommendations",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of AI recommendations."
+    },
+    {
+      "name": "app.ai.coach.max-suggested-questions",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of suggested follow-up questions."
+    },
+    {
+      "name": "app.ai.rate-limit.requests-per-minute",
+      "type": "java.lang.Integer",
+      "description": "Maximum AI requests permitted per minute."
+    },
+    {
+      "name": "app.ai.rate-limit.requests-per-day",
+      "type": "java.lang.Integer",
+      "description": "Maximum AI requests permitted per day."
+    }
+  ]
+}

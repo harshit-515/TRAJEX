@@ -1,0 +1,272 @@
+/* ==================================================
+   TRAJEX Progress Tracking
+================================================== */
+
+.step-progress-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding-top: 14px;
+    border-top: 1px solid #e7e8ef;
+}
+
+/* Start Learning button */
+
+.step-start-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 18px;
+    background: #584b9f;
+    color: #ffffff;
+    border: 1px solid #584b9f;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.step-start-btn:hover {
+    background: #463a89;
+}
+
+.step-start-btn:active {
+    transform: scale(0.98);
+}
+
+/* Complete step button */
+
+.step-complete-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 18px;
+    background: #168354;
+    color: #ffffff;
+    border: 1px solid #168354;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.step-complete-btn:hover {
+    background: #116941;
+}
+
+.step-complete-btn:active {
+    transform: scale(0.98);
+}
+
+/* Disabled button */
+
+.step-start-btn:disabled,
+.step-complete-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+}
+
+/* Keyboard accessibility */
+
+.step-start-btn:focus-visible,
+.step-complete-btn:focus-visible,
+.progress-reassess-btn:focus-visible {
+    outline: 3px solid #b6aaed;
+    outline-offset: 3px;
+}
+
+/* Learning in progress */
+
+.step-learning-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    background: #e8f1ff;
+    color: #245ea8;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #cadfff;
+    border-radius: 10px;
+}
+
+/* Completed step */
+
+.step-completed-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 16px;
+    background: #e0f6ea;
+    color: #14764a;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid #bfe8d2;
+    border-radius: 10px;
+}
+
+/* Locked step */
+
+.step-locked-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 16px;
+    background: #f1f2f6;
+    color: #666977;
+    border: 1px solid #e1e3eb;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Started and completed dates */
+
+.step-progress-date {
+    margin: 0;
+    color: #747681;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Progress messages */
+
+.step-progress-message {
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.step-progress-message[hidden] {
+    display: none;
+}
+
+.step-message-success {
+    background: #e2f8ed;
+    color: #14764a;
+    border: 1px solid #c6ead9;
+}
+
+.step-message-error {
+    background: #ffeded;
+    color: #b32e2e;
+    border: 1px solid #f1cccc;
+}
+
+/* Roadmap completion banner */
+
+.roadmap-completion-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 26px 20px;
+    background: #e8faf0;
+    border: 1px solid #bce7d0;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.completion-check {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #168354;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.roadmap-completion-banner h3 {
+    margin: 0;
+    color: #14764a;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.roadmap-completion-banner p {
+    margin: 0;
+    color: #40715a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Reassessment button */
+
+.progress-reassess-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #168354;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.progress-reassess-btn:hover {
+    background: #116941;
+}
+
+/* Progress update notification */
+
+.roadmap-update-message {
+    padding: 14px 18px;
+    background: #e0f6ea;
+    border: 1px solid #bfe8d2;
+    border-radius: 10px;
+    color: #14764a;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .step-start-btn,
+    .step-complete-btn {
+        padding: 13px 14px;
+        font-size: 13px;
+    }
+
+    .step-locked-box {
+        font-size: 12px;
+    }
+
+    .step-learning-status,
+    .step-completed-box {
+        font-size: 13px;
+    }
+
+    .roadmap-completion-banner h3 {
+        font-size: 20px;
+    }
+
+    .progress-reassess-btn {
+        width: 100%;
+    }
+}

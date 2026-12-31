@@ -1,0 +1,349 @@
+/* ==================================================
+   TRAJEX Learning Resources
+================================================== */
+
+.roadmap-step-resources {
+    width: 100%;
+}
+
+/* View Resources button */
+
+.learning-resources-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 13px 18px;
+    border: 1px solid #dcd6f7;
+    border-radius: 10px;
+    background: #f0edff;
+    color: #514493;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.learning-resources-btn:hover {
+    background: #e4dfff;
+    border-color: #b7adeb;
+}
+
+.learning-resources-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.learning-resources-btn:focus-visible {
+    outline: 3px solid #a99ce5;
+    outline-offset: 3px;
+}
+
+.learning-resources-btn[aria-expanded="true"] {
+    background: #e6e1ff;
+    border-color: #b5a9ed;
+}
+
+/* Resource content */
+
+.learning-resources-content {
+    margin-top: 18px;
+}
+
+.learning-resources-content[hidden] {
+    display: none;
+}
+
+.learning-resources-title {
+    margin: 0 0 15px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #24252b;
+}
+
+.learning-resources-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual resource card */
+
+.learning-resource-card {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 17px;
+    border: 1px solid #e1e3ee;
+    border-radius: 13px;
+    background: #fafafe;
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.learning-resource-card:hover {
+    border-color: #b8afe8;
+    background: #f7f5ff;
+}
+
+/* Resource header */
+
+.learning-resource-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.learning-resource-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #e9e5fc;
+    color: #584b9f;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.learning-resource-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.learning-resource-heading h5 {
+    margin: 0;
+    color: #24252b;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.learning-resource-platform {
+    color: #6556af;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Description */
+
+.learning-resource-description {
+    margin: 0;
+    color: #646773;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Resource badges */
+
+.learning-resource-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+}
+
+.resource-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Resource types */
+
+.resource-video {
+    background: #ffe8e8;
+    color: #bc3535;
+}
+
+.resource-article {
+    background: #e2edff;
+    color: #245ea8;
+}
+
+.resource-documentation {
+    background: #e9e5ff;
+    color: #514493;
+}
+
+.resource-course {
+    background: #fff0d4;
+    color: #9b620b;
+}
+
+.resource-practice {
+    background: #def5e9;
+    color: #16764d;
+}
+
+.resource-project {
+    background: #f4e3ff;
+    color: #8844a7;
+}
+
+.resource-default {
+    background: #eeeeee;
+    color: #555555;
+}
+
+/* Difficulty */
+
+.resource-beginner {
+    background: #e0f6ea;
+    color: #14764a;
+}
+
+.resource-intermediate {
+    background: #fff3da;
+    color: #98600a;
+}
+
+.resource-advanced {
+    background: #ffeded;
+    color: #bd3636;
+}
+
+/* Pricing */
+
+.resource-free {
+    background: #d9f8e9;
+    color: #117646;
+}
+
+.resource-paid {
+    background: #ffe7df;
+    color: #b14d28;
+}
+
+/* Open resource link */
+
+.learning-resource-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    padding: 11px 18px;
+    border-radius: 9px;
+    background: #584b9f;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.learning-resource-link:visited {
+    color: #ffffff;
+}
+
+.learning-resource-link:hover {
+    background: #463a89;
+    color: #ffffff;
+}
+
+.learning-resource-link:focus-visible {
+    outline: 3px solid #a99ce5;
+    outline-offset: 3px;
+}
+
+/* Loading */
+
+.learning-resource-loading {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #584b9f;
+}
+
+/* Empty resources */
+
+.learning-resource-empty {
+    padding: 16px;
+    border: 1px solid #e4e5ef;
+    border-radius: 10px;
+    background: #f7f8fc;
+    color: #707380;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Revision step */
+
+.learning-resource-revision {
+    margin: 0;
+    padding: 14px;
+    border-radius: 10px;
+    background: #f0edff;
+    color: #584b9f;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Error handling */
+
+.learning-resource-error {
+    padding: 15px;
+    background: #fff0f0;
+    color: #b62e2e;
+    border: 1px solid #f1cccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.learning-resource-unavailable {
+    margin: 0;
+    color: #a33b3b;
+    font-size: 13px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .learning-resource-card {
+        padding: 14px;
+    }
+
+    .learning-resource-heading h5 {
+        font-size: 14px;
+    }
+
+    .learning-resource-description {
+        font-size: 13px;
+    }
+
+    .learning-resource-number {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    .learning-resource-link {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .learning-resources-btn {
+        font-size: 13px;
+    }
+
+    .resource-badge {
+        font-size: 10px;
+        padding: 5px 9px;
+    }
+}

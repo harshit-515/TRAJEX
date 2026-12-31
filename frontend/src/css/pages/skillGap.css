@@ -1,0 +1,432 @@
+/* ==================================================
+   TRAJEX Skill Gap Analysis
+================================================== */
+
+.gap-launch-section {
+    width: 100%;
+    margin-top: 24px;
+}
+
+.gap-analysis-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 16px 20px;
+    background: #584b9f;
+    color: #ffffff;
+    border: none;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.gap-analysis-btn:hover {
+    background: #463a89;
+}
+
+.gap-analysis-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.gap-analysis-btn:focus-visible {
+    outline: 3px solid #b2a5f1;
+    outline-offset: 3px;
+}
+
+.gap-analysis-content {
+    margin-top: 24px;
+    scroll-margin-top: 20px;
+}
+
+.gap-analysis-content[hidden] {
+    display: none;
+}
+
+/* Main container */
+
+.skill-gap-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Header */
+
+.gap-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.gap-eyebrow {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #584b9f;
+}
+
+.gap-heading h3 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+    color: #24252b;
+}
+
+.gap-heading p {
+    margin: 0;
+    font-size: 14px;
+    color: #727580;
+    line-height: 1.6;
+}
+
+/* Job readiness card */
+
+.gap-readiness-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 28px 20px;
+    background: #f3f1ff;
+    border: 1px solid #ddd8f7;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.gap-readiness-label {
+    font-size: 15px;
+    font-weight: 700;
+    color: #646078;
+}
+
+.gap-readiness-score {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: #584b9f;
+}
+
+.gap-readiness-level {
+    display: inline-flex;
+    padding: 7px 16px;
+    background: #e3defc;
+    color: #514493;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.gap-readiness-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #646773;
+}
+
+.gap-readiness-progress {
+    width: 100%;
+    height: 10px;
+    background: #dfdcf0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 5px 0;
+}
+
+.gap-readiness-fill {
+    height: 100%;
+    background: #7465c4;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Summary cards */
+
+.gap-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.gap-summary-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 18px 8px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.gap-summary-card strong {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.gap-summary-card span {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.gap-summary-strong {
+    background: #e4f7ee;
+    color: #14764a;
+    border: 1px solid #c6ead9;
+}
+
+.gap-summary-medium {
+    background: #fff5de;
+    color: #98600a;
+    border: 1px solid #f1dfb8;
+}
+
+.gap-summary-weak {
+    background: #ffeded;
+    color: #bd3636;
+    border: 1px solid #f2cccc;
+}
+
+/* Skill breakdown */
+
+.gap-breakdown h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.gap-description {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: #747681;
+}
+
+/* Legend */
+
+.gap-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666977;
+}
+
+.gap-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.gap-legend-achieved {
+    width: 18px;
+    height: 7px;
+    border-radius: 5px;
+    background: #7465c4;
+}
+
+.gap-legend-target {
+    width: 3px;
+    height: 15px;
+    background: #24252b;
+    border-radius: 3px;
+}
+
+/* Individual skill cards */
+
+.gap-skills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.gap-skill-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid #e2e4ed;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.gap-skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.gap-skill-header h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #24252b;
+}
+
+.gap-status {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.gap-status.gap-strong {
+    background: #e4f7ee;
+    color: #14764a;
+}
+
+.gap-status.gap-improvement {
+    background: #fff5de;
+    color: #98600a;
+}
+
+.gap-status.gap-weak {
+    background: #ffeded;
+    color: #bd3636;
+}
+
+.gap-status.gap-neutral {
+    background: #eeeeee;
+    color: #555555;
+}
+
+/* Score comparison */
+
+.gap-score-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+    color: #646773;
+}
+
+.gap-score-row strong {
+    color: #24252b;
+    margin-left: 4px;
+}
+
+/* Progress bar */
+
+.gap-progress {
+    position: relative;
+    width: 100%;
+    height: 9px;
+    background: #e9ebf2;
+    border-radius: 20px;
+}
+
+.gap-progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.gap-progress-fill.gap-strong {
+    background: #24a66b;
+}
+
+.gap-progress-fill.gap-improvement {
+    background: #e7a22e;
+}
+
+.gap-progress-fill.gap-weak {
+    background: #df5555;
+}
+
+.gap-progress-fill.gap-neutral {
+    background: #7465c4;
+}
+
+.gap-target-marker {
+    position: absolute;
+    top: -4px;
+    width: 3px;
+    height: 17px;
+    background: #24252b;
+    border-radius: 3px;
+    transform: translateX(-50%);
+}
+
+/* Skill footer */
+
+.gap-skill-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+    color: #6b6e7a;
+}
+
+.gap-skill-footer strong {
+    margin-left: 4px;
+    color: #24252b;
+}
+
+/* Loading and error */
+
+.gap-loading {
+    padding: 25px;
+    text-align: center;
+    color: #584b9f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gap-error {
+    padding: 16px;
+    background: #fff0f0;
+    color: #b62e2e;
+    border: 1px solid #f5cdcd;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .gap-readiness-score {
+        font-size: 42px;
+    }
+
+    .gap-summary-grid {
+        gap: 6px;
+    }
+
+    .gap-summary-card {
+        padding: 14px 5px;
+    }
+
+    .gap-summary-card strong {
+        font-size: 23px;
+    }
+
+    .gap-summary-card span {
+        font-size: 11px;
+    }
+
+    .gap-skill-card {
+        padding: 14px;
+    }
+
+    .gap-skill-header h4 {
+        font-size: 14px;
+    }
+
+    .gap-score-row,
+    .gap-skill-footer {
+        font-size: 12px;
+    }
+}

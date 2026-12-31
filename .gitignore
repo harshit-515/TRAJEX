@@ -1,0 +1,106 @@
+# ==========================================
+# TRAJEX - Root Git Configuration
+# ==========================================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+application-local.yml
+application-secrets.properties
+application-secrets.yml
+
+# Credentials
+credentials.json
+secrets.json
+service-account.json
+
+# Private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Maven build output
+backend/target/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Logs
+*.log
+logs/
+
+# Backup folders
+TRAJEX-demo-backup-*/
+database-backups/
+
+# Existing SQL files pending review
+/TRAJEX_7_5_FULL.sql
+/TRAJEX_9_7.sql
+
+# Database backups
+*.dump
+*.backup
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# TRAJEX 14.4 local-only files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pgpass
+pgpass.conf
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.zip
+*.7z
+*.rar
+*.class
+target/
+node_modules/
+dist/
+coverage/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+TRAJEX-Migrations/
+TRAJEX-backups/
+application-local.*
+application-secrets.*
+secrets.*
+credentials.json
+*service-account*.json
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+# End TRAJEX 14.4

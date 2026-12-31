@@ -1,0 +1,65 @@
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 5px;
+    padding: 13px 19px;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: background-color .2s, color .2s, border-color .2s;
+}
+
+.button--primary {
+    background: var(--color-action);
+    color: #fff;
+}
+
+.button--primary:hover {
+    background: var(--color-action-hover);
+}
+
+.button--dark {
+    background: var(--color-ink);
+    color: white;
+    font-weight: 600;
+    padding: 13px 18px;
+}
+
+.button--dark:hover {
+    background: #40414b;
+}
+
+.button--circle {
+    width: 43px;
+    height: 43px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    color: #24252b;
+    background: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.button--circle:hover {
+    background: var(--accent-lavender);
+    color: var(--color-ink);
+}
+
+.closing .button:focus-visible {
+    outline-color: var(--color-ink);
+}
+
+/* v1.3.2: geometric centering, independent of font metrics. */
+
+.button--circle > svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    pointer-events: none;
+}

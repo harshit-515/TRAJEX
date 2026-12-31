@@ -1,0 +1,209 @@
+/* Fixed rail lives in the outer page gutter. It never participates in document layout. */
+
+.site-rail {
+    position: fixed;
+    z-index: 20;
+    top: 50%;
+    left: 10px;
+    transform: translate(-12px,-50%);
+    width: 54px;
+    max-height: calc(100dvh - 24px);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: rgba(255,255,255,.97);
+    padding: 5px;
+    box-shadow: 0 10px 32px #24252b13;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .24s ease,transform .32s cubic-bezier(.22,1,.36,1),visibility 0s linear .32s;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.site-rail nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.rail-link {
+    width: 42px;
+    height: 42px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--color-text);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background .18s,color .18s;
+}
+
+.rail-link svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+}
+
+.rail-link:hover,.rail-link[aria-current=page] {
+    background: var(--accent-lavender);
+    color: var(--color-accent);
+}
+
+.rail-link.rail-primary {
+    background: var(--color-action);
+    color: white;
+}
+
+.rail-link.rail-primary:hover {
+    background: var(--color-action-hover);
+}
+
+.rail-link:focus-visible {
+    outline-offset: -3px;
+}
+
+.rail-divider {
+    height: 1px;
+    background: var(--color-border);
+    margin: 3px 5px;
+    flex: none;
+}
+
+.nav-ready.nav-compact .site-rail {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(0,-50%);
+    transition-delay: 0s;
+}
+
+@media(max-width:1180px) and (min-width:651px) {
+
+    .site-rail {
+        left: 4px;
+        width: 46px;
+        padding: 3px;
+    }
+
+    .rail-link {
+        width: 38px;
+        height: 38px;
+    }
+
+    .rail-link svg {
+        width: 19px;
+        height: 19px;
+    }
+}
+
+@media(max-height:650px) and (min-width:651px) {
+
+    .site-rail nav {
+        gap: 2px;
+    }
+
+    .rail-link {
+        height: 34px;
+    }
+}
+
+@media(max-width:650px) {
+
+    .site-rail {
+        width: auto;
+        max-width: calc(100vw - 16px);
+        max-height: none;
+        left: 50%;
+        top: auto;
+        bottom: 8px;
+        transform: translate(-50%,14px);
+        overflow-x: auto;
+        overflow-y: hidden;
+        border-radius: 12px;
+        padding: 4px;
+    }
+
+    .site-rail nav {
+        flex-direction: row;
+        gap: 3px;
+    }
+
+    .rail-link {
+        width: 37px;
+        height: 37px;
+    }
+
+    .rail-link svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .rail-divider {
+        width: 1px;
+        height: auto;
+        margin: 4px 2px;
+    }
+
+    .nav-ready.nav-compact .site-rail {
+        transform: translate(-50%,0);
+    }
+
+    body.nav-ready {
+        padding-bottom: 60px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .site-rail,.site-navbar {
+        transition: none !important;
+    }
+}
+
+.site-rail .rail-primary {
+    color: #fff;
+    background: var(--color-action);
+}
+
+.site-rail .rail-primary:hover {
+    background: var(--color-action-hover);
+}
+
+.site-rail {
+    background: var(--color-surface);
+    box-shadow: 0 4px 16px #24252b0b;
+    border-color: var(--color-border);
+    scrollbar-width: none;
+}
+
+.site-rail::-webkit-scrollbar {
+    display: none;
+}
+
+.rail-link[aria-current=location] {
+    background: var(--accent-lavender);
+    color: var(--color-accent);
+}
+
+@media(min-width:651px) {
+
+    .site-rail {
+        left: 10px;
+    }
+
+    .nav-ready.nav-compact .site-rail {
+        transform: translate(0,-50%);
+    }
+}
+
+@media(max-width:1180px) and (min-width:651px) {
+
+    .site-rail {
+        left: 4px;
+    }
+}

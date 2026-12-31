@@ -1,0 +1,40 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+.env
+.env.*
+__pycache__/
+playwright-report/
+test-results/
+# ==========================================
+# TRAJEX - Frontend Security
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Local credentials
+credentials.json
+secrets.json
+service-account.json
+
+# Private keys
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Local configuration
+.vscode/launch.json
+.vscode/settings.local.json
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,75 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+# ==========================================
+# TRAJEX - Environment Variables and Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Local Spring Boot Configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+# Private Keys and Keystores
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Local Credentials
+credentials.json
+secrets.json
+service-account.json
+
+# Database Backups
+*.dump
+*.backup
+database-backups/
+db-backups/
+
+# Application Logs
+*.log
+logs/
+
+# Local IDE Environment Configuration
+.vscode/launch.json
+.vscode/settings.local.json

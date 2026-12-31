@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f9fc" />
+    <title>Create an account — TRAJEX</title>
+    <link rel="icon" href="../../public/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components/buttons.css" />
+    <link rel="stylesheet" href="../css/components/forms.css" />
+    <link rel="stylesheet" href="../css/pages/auth.css" />
+    <link rel="stylesheet" href="../css/components/navbar.css" />
+    <link rel="stylesheet" href="../css/components/sidebar.css" />
+  </head>
+  <body class="auth-page">
+    <a class="skip-link" href="#auth-main">Skip to form</a>
+    <div class="auth-shell">
+      <div class="auth-left">
+        <header class="site-header" data-site-header>
+          <nav class="navbar site-navbar" aria-label="Main navigation">
+            <a
+              class="brand"
+              href="../../index.html"
+              data-nav-key="home"
+              aria-label="TRAJEX home"
+              >TRAJEX<span>.</span></a
+            >
+            <div class="site-nav-links">
+              <a
+                class="site-nav-link"
+                data-nav-key="dashboard"
+                href="dashboard.html"
+                >Dashboard</a
+              ><a
+                class="site-nav-link"
+                data-nav-key="journey"
+                href="../../index.html#story"
+                >The journey</a
+              ><a
+                class="site-nav-link"
+                data-nav-key="experience"
+                href="../../index.html#outcomes"
+                >Experience</a
+              ><a
+                class="site-nav-link"
+                data-nav-key="progress"
+                href="dashboard.html?view=progress"
+                >Progress</a
+              ><a
+                class="site-nav-link"
+                data-nav-key="courses"
+                href="dashboard.html?view=courses"
+                >Courses</a
+              ><a
+                class="site-nav-link"
+                data-nav-key="faq"
+                href="../../index.html#faq"
+                >FAQ</a
+              >
+            </div>
+            <div class="nav-actions site-nav-actions">
+              <a
+                class="nav-login"
+                href="login.html"
+                data-nav-key="login"
+                aria-label="Log in"
+                title="Log in"
+                >Log in</a
+              ><a
+                class="button button--primary site-assessment"
+                data-nav-key="assessment"
+                aria-label="Take Assessment"
+                title="Take Assessment"
+                href="../../index.html?assessment=start"
+                >Take Assessment <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </nav>
+        </header>
+        <aside
+          class="site-rail"
+          data-site-rail
+          aria-label="Compact navigation"
+          inert
+          aria-hidden="true"
+        >
+          <nav aria-label="Quick navigation">
+            <a
+              class="rail-link rail-brand"
+              href="../../index.html"
+              data-nav-key="home"
+              title="TRAJEX home"
+              aria-label="TRAJEX home"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zM9 21v-7h6v7"
+                />
+              </svg>
+            </a>
+            <div class="rail-divider" aria-hidden="true"></div>
+            <a
+              class="rail-link"
+              data-nav-key="dashboard"
+              aria-label="Dashboard"
+              title="Dashboard"
+              href="dashboard.html"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="3" y="3" width="8" height="8" rx="1.5" />
+                <rect x="13" y="3" width="8" height="8" rx="1.5" />
+                <rect x="3" y="13" width="8" height="8" rx="1.5" />
+                <rect x="13" y="13" width="8" height="8" rx="1.5" />
+              </svg> </a
+            ><a
+              class="rail-link"
+              data-nav-key="journey"
+              aria-label="The journey"
+              title="The journey"
+              href="../../index.html#story"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M3 20h6v-6h6V8h6M17 4h4v4" />
+              </svg> </a
+            ><a
+              class="rail-link"
+              data-nav-key="experience"
+              aria-label="Experience"
+              title="Experience"
+              href="../../index.html#outcomes"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <path d="M3 9h18m-13 6 3 2 5-5" />
+              </svg> </a
+            ><a
+              class="rail-link"
+              data-nav-key="progress"
+              aria-label="Progress"
+              title="Progress"
+              href="dashboard.html?view=progress"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 19V5m0 14h16M7 15l4-5 4 3 5-7" />
+              </svg> </a
+            ><a
+              class="rail-link"
+              data-nav-key="courses"
+              aria-label="Courses"
+              title="Courses"
+              href="dashboard.html?view=courses"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2zm0 0v15"
+                />
+              </svg> </a
+            ><a
+              class="rail-link"
+              data-nav-key="faq"
+              aria-label="FAQ"
+              title="FAQ"
+              href="../../index.html#faq"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2m0 3h.01" />
+              </svg>
+            </a>
+            <div class="rail-divider" aria-hidden="true"></div>
+            <a
+              class="rail-link rail-primary"
+              data-nav-key="assessment"
+              aria-label="Take Assessment"
+              title="Take Assessment"
+              href="../../index.html?assessment=start"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="5" y="4" width="14" height="17" rx="2" />
+                <path d="M9 4V2h6v2m-6 9 2 2 4-4" />
+              </svg> </a
+            ><a
+              class="rail-link"
+              href="login.html"
+              data-nav-key="login"
+              aria-label="Log in"
+              title="Log in"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M14 4h5v16h-5M3 12h12m-4-4 4 4-4 4" />
+              </svg>
+            </a>
+          </nav>
+        </aside>
+        <main class="auth-content" id="auth-main">
+          <h1>Create an account</h1>
+          <p class="auth-preview-note">
+            Create your account and start your personalized career journey.
+          </p>
+          <form class="auth-form" data-mode="register" novalidate method="post">
+            <div class="auth-field">
+              <label for="full-name">Full name</label
+              ><input
+                id="full-name"
+                type="text"
+                placeholder="Alex Example"
+                autocomplete="name"
+                aria-describedby="full-name-error"
+                required
+                maxlength="100"
+              /><span
+                class="field-error"
+                id="full-name-error"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="auth-field">
+              <label for="email">Email address</label
+              ><input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                aria-describedby="email-error"
+                required
+                maxlength="254"
+              /><span
+                class="field-error"
+                id="email-error"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="auth-field">
+              <label for="password">Password</label>
+              <div class="password-wrap">
+                <input
+                  id="password"
+                  type="password"
+                  placeholder="At least 15 characters"
+                  autocomplete="new-password"
+                  aria-describedby="password-error password-help"
+                  required
+                  
+                /><button
+                  type="button"
+                  class="password-toggle"
+                  data-target="password"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"
+                    />
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      class="eye-slash"
+                      d="M3 3l18 18"
+                      style="display: none"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <span class="field-help" id="password-help"
+                >Use at least 15 characters and at most 72 UTF-8 bytes.</span
+              ><span
+                class="field-error"
+                id="password-error"
+                aria-live="polite"
+              ></span>
+            </div>
+            <div class="auth-field">
+              <label for="confirmation">Confirm password</label>
+              <div class="password-wrap">
+                <input
+                  id="confirmation"
+                  type="password"
+                  placeholder="Re-enter your password"
+                  autocomplete="new-password"
+                  aria-describedby="confirmation-error"
+                  required
+                  
+                /><button
+                  type="button"
+                  class="password-toggle"
+                  data-target="confirmation"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"
+                    />
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      class="eye-slash"
+                      d="M3 3l18 18"
+                      style="display: none"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <span
+                class="field-error"
+                id="confirmation-error"
+                aria-live="polite"
+              ></span>
+            </div>
+            <button
+              type="submit"
+              class="button button--primary auth-submit"
+              disabled
+            >
+              Sign up
+            </button>
+            <noscript>
+              <p>Enable JavaScript to create your TRAJEX account.</p>
+            </noscript>
+            <div class="auth-status" role="status" tabindex="-1" hidden></div>
+          </form>
+          <p class="auth-switch">
+            Already have an account?
+            <a class="auth-text-link" href="login.html" data-return>Log in</a>
+          </p>
+        </main>
+        <footer class="auth-bottom">
+          <span>© 2026 TRAJEX</span
+          ><a href="../../index.html" data-continue>Continue as guest</a>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="../js/pages/login.js"></script>
+    <script type="module" src="../js/components/navbar.js"></script>
+  </body>
+</html>

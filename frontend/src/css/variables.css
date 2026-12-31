@@ -1,0 +1,53 @@
+:root {
+    color-scheme: light;
+    --color-background: #f7f9fc;
+    --color-surface: #ffffff;
+    --color-text: #22242b;
+    --color-body: #414650;
+    --color-accent: #50489a;
+    --color-action: #24252b;
+    --color-action-hover: #40414b;
+    --color-cta: #50489a;
+    --color-border: #cbd0dc;
+    --color-ivory: #ffffff;
+    --color-ink: #24252b;
+    --accent-lavender: #d8d4fa;
+    --accent-blue: #cfe8fa;
+    --accent-mint: #def2d4;
+    --accent-peach: #f7ded8;
+    --font-body: 'Manrope',Arial,sans-serif;
+    --font-display: 'Space Grotesk',Arial,sans-serif;
+    --content-max: 1800px;
+    --page-gutter: max(5.5vw,84px);
+}
+
+/* Shared desktop content gutter: reserve rail width + a 20px gap at all scroll positions. */
+
+@media(max-width:1180px) and (min-width:651px) {
+
+    :root {
+        --page-gutter: max(5.5vw,70px);
+    }
+}
+
+@media(max-width:650px) {
+
+    :root {
+        --page-gutter: 16px;
+    }
+}
+
+/* v1.7 — flat surface system and shared spacing. */
+
+:root {
+    --color-background: #f1f3f7;
+    --color-surface: #fff;
+    --color-border: #d5dae4;
+    --color-text: #22242b;
+    --color-body: #414650;
+    --radius-panel: 16px;
+    --radius-control: 8px;
+    --motion-fast: 180ms;
+    --motion-normal: 280ms;
+    --space-section: clamp(40px,5vw,76px);
+}
