@@ -1,0 +1,96 @@
+services:
+  - type: web
+    name: trajex-backend
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    rootDir: backend
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: commit
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SERVER_ADDRESS
+        value: '0.0.0.0'
+      - key: SERVER_PORT
+        value: '10000'
+      - key: PORT
+        value: '10000'
+      - key: SPRING_JPA_HIBERNATE_DDLAUTO
+        value: 'validate'
+      - key: SPRING_JPA_SHOW_SQL
+        value: 'false'
+      - key: SPRING_SQL_INIT_MODE
+        value: 'never'
+      - key: SPRING_FLYWAY_ENABLED
+        value: 'false'
+      - key: SPRING_LIQUIBASE_ENABLED
+        value: 'false'
+      - key: SPRING_DATASOURCE_HIKARI_MAXIMUMPOOLSIZE
+        value: '3'
+      - key: SPRING_DATASOURCE_HIKARI_MINIMUMIDLE
+        value: '0'
+      - key: SPRING_DATASOURCE_HIKARI_CONNECTIONTIMEOUT
+        value: '30000'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_SSL_ENABLE
+        value: 'false'
+      - key: SPRING_MAIL_HOST
+        value: 'smtp-relay.brevo.com'
+      - key: SPRING_MAIL_PORT
+        value: '2525'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_AUTH
+        value: 'true'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_STARTTLS_ENABLE
+        value: 'true'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_STARTTLS_REQUIRED
+        value: 'true'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_SSL_CHECKSERVERIDENTITY
+        value: 'true'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_CONNECTIONTIMEOUT
+        value: '10000'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_TIMEOUT
+        value: '10000'
+      - key: SPRING_MAIL_PROPERTIES_MAIL_SMTP_WRITETIMEOUT
+        value: '10000'
+      - key: SERVER_ERROR_INCLUDE_MESSAGE
+        value: 'never'
+      - key: SERVER_ERROR_INCLUDE_STACKTRACE
+        value: 'never'
+      - key: SERVER_TOMCAT_THREADS_MAX
+        value: '30'
+      - key: SERVER_TOMCAT_THREADS_MINSPARE
+        value: '2'
+      - key: SPRING_PROFILES_ACTIVE
+        value: 'prod'
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
+      - key: SPRING_MAIL_USERNAME
+        sync: false
+      - key: SPRING_MAIL_PASSWORD
+        sync: false
+      - key: APP_MAIL_FROM
+        sync: false
+      - key: TRAJEX_GEMINI_API_KEY
+        sync: false
+      - key: TRAJEX_PROD_DB_PASSWORD
+        sync: false
+      - key: TRAJEX_PROD_DB_URL
+        sync: false
+      - key: TRAJEX_PROD_DB_USERNAME
+        sync: false
+      - key: TRAJEX_PROD_GEMINI_API_KEY
+        sync: false
+      - key: TRAJEX_PROD_JWT_ISSUER
+        sync: false
+      - key: TRAJEX_PROD_JWT_SECRET
+        sync: false
+      - key: TRAJEX_PROD_MAIL_PASSWORD
+        sync: false
+      - key: TRAJEX_PROD_MAIL_USERNAME
+        sync: false

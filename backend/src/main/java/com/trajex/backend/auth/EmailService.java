@@ -23,7 +23,7 @@ public class EmailService {
 
     public EmailService(
             JavaMailSender mailSender,
-            @Value("${spring.mail.username}") String senderEmail,
+            @Value("${app.mail.from:${spring.mail.username}}") String senderEmail,
             @Value("${app.password-reset.expiration}") long expirationSeconds) {
 
         if (expirationSeconds <= 0) {
